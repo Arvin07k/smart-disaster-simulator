@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Disaster Response Simulator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://api.mapbox.com/mapbox-gl-js/v2.6.1/mapbox-gl.js"></script>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v2.6.1/mapbox-gl.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <h1>Smart Disaster Response Simulator</h1>
+    </header>
+    <main>
+        <div id="map"></div>
+        <div id="controls">
+            <button id="start-simulation">Start Simulation</button>
+            <button id="stop-simulation">Stop Simulation</button>
+        </div>
+        <div id="results">
+            <h2>Simulation Results</h2>
+            <pre id="output"></pre>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Smart Disaster Response Simulator</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/mapbox_integration.js') }}"></script>
+</body>
+</html>
